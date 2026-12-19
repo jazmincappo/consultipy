@@ -434,7 +434,7 @@ function previsualizar(boton) {
     if (mensaje) muestra.append(mensaje.cloneNode(true));
     else if (mes === 1) muestra.append("🎉 ¡Feliz Año Nuevo!");
     else if (mes === 5) muestra.append("¡Feliz Día de la Independencia, Paraguay!");
-    else muestra.append(mes === 12 ? "Luna tiene un gorrito de Navidad." : "Lana se volvió vampira, AUX!");
+    else muestra.append(mes === 12 ? "Luna tiene un gorrito de Navidad." : "Luna se volvió vampira, aux!");
 
 }
 for (const boton of botonesFecha) {
